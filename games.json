@@ -30,12 +30,12 @@
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/e7/2d/afe72d16-e409-f3e9-de62-dbeae40df3e5/Placeholder.mill/200x200bb-75.webp",
     "category": "Lifestyle",
     "isNew": false,
-    "isUpdate": false,
-    "version": "1.5.0",
+    "isUpdate": true,
+    "version": "2.0",
     "update-title": "Chrome & Cat-Eye is here!",
     "message": ["A brand-new course just landed.", "Update now to start learning."],
     "what-new": ["Chrome & Cat-Eye course", "20 new stickers", "Bug fixes"],
-    "update-button": "Get 2.1"
+    "update-button": "Get 2.0"
   },
 {
    "id": "NG_3",
