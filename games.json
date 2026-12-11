@@ -1,6 +1,17 @@
 
 [
   {
+  "id": "com.partytime.games",
+  "title": "Party Playbook",
+  "description": "50+ party games for family and friends.",
+  "url": "https://apps.apple.com/app/idXXXXXXXXXX",
+  "icon": "…",
+  "isNew": true,
+    "version": "1",
+    "what-new": ["Chrome & Cat-Eye course", "20 new stickers", "Bug fixes"],
+  
+},
+  {
     "id": "NG_1",
     "title": "Nate's Music Drop",
     "description": "Check out my latest creation!",
