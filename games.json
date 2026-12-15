@@ -1,5 +1,17 @@
 
 [
+  
+  {
+  "id": "com.nightlyreads.app",
+  "title": "Nightly Reads",
+  "description": "Build good reading habits. Bedtime stories, grades 1–8",
+  "url": ",https://apps.apple.com/ca/app/nightly-reads/id6846960913"
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/56/b6/f056b672-4caa-fe77-8555-5e2ff0f9860b/Placeholder.mill/200x200Icon.ApSiOS01-75.webp",
+  "isNew": true,
+  "version": "1",
+  "what-new": ["Start building children's reading habit"]
+  
+},
   {
   "id": "com.partytime.games",
   "title": "Party Playbook",
